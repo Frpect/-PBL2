@@ -1,0 +1,20 @@
+1|Hamburger|50000|Hamburger bò phô mai
+2|Pizza hải sản|120000|Pizza hải sản đặc biệt với tôm và mực
+3|Khoai tây chiên|25000|Khoai tây chiên giòn rụm
+4|Gà rán truyền thống|35000|Gà rán giòn tan vị cổ điển
+5|Coca-Cola|10000|Nước ngọt có gas Coca-Cola
+6|Pepsi|10000|Pepsi lạnh sảng khoái
+7|Hotdog|40000|Xúc xích kẹp bánh mì mềm
+8|Bánh mì kẹp thịt|30000|Bánh mì kẹp thịt nguội và rau tươi
+9|Mì Ý sốt bò bằm|80000|Mì Ý sốt bò bằm đậm vị
+10|Trà chanh|15000|Trà chanh mát lạnh giải khát
+11|Pizza phô mai|100000|Pizza phô mai Mozzarella tan chảy
+12|Pizza xúc xích|110000|Pizza phủ xúc xích và phô mai béo ngậy
+13|Pizza gà BBQ|125000|Pizza gà nướng BBQ cay nhẹ
+14|Pizza thập cẩm|130000|Pizza đủ vị: xúc xích, thịt nguội, rau củ
+15|Gà rán cay|37000|Gà rán vị cay nồng hấp dẫn
+16|Gà nướng mật ong|40000|Gà nướng mật ong ngọt dịu
+17|Gà sốt tiêu đen|42000|Gà chiên sốt tiêu đen đậm đà
+18|Cánh gà chiên nước mắm|38000|Cánh gà chiên nước mắm thơm lừng
+19|Gà viên lắc phô mai|35000|Gà viên giòn tan phủ bột phô mai
+20|Gà popcorn|30000|Gà popcorn nhỏ giòn vui miệng

@@ -1,0 +1,90 @@
+DH1|Đã hoàn thành|1759276800|2
+Hamburger|50000|1
+Khoai tây chiên|25000|2
+DH2|Đã hoàn thành|1759363200|3
+Pizza hải sản|120000|1
+Gà rán truyền thống|35000|1
+Coca-Cola|10000|1
+DH3|Đã hoàn thành|1759449600|2
+Pizza phô mai|100000|1
+Hotdog|40000|1
+DH4|Đã hoàn thành|1759536000|4
+Mì Ý sốt bò bằm|80000|1
+Trà chanh|15000|2
+Pepsi|10000|1
+Gà rán truyền thống|35000|1
+DH5|Đã hoàn thành|1759622400|2
+Pizza xúc xích|110000|1
+Khoai tây chiên|25000|3
+DH6|Đã hoàn thành|1759708800|3
+Pizza thập cẩm|130000|1
+Gà rán cay|37000|1
+Trà chanh|15000|2
+DH7|Đã hoàn thành|1759795200|1
+Gà nướng mật ong|40000|2
+DH8|Đã hoàn thành|1759881600|3
+Cánh gà chiên nước mắm|38000|1
+Gà viên lắc phô mai|35000|1
+Pepsi|10000|1
+DH9|Đã hoàn thành|1759968000|2
+Gà popcorn|30000|2
+Coca-Cola|10000|2
+DH10|Đã hoàn thành|1760054400|2
+Pizza hải sản|120000|1
+Khoai tây chiên|25000|2
+DH11|Đã hoàn thành|1760140800|3
+Hotdog|40000|1
+Bánh mì kẹp thịt|30000|1
+Trà chanh|15000|1
+DH12|Đã hoàn thành|1760227200|2
+Pizza phô mai|100000|1
+Gà rán truyền thống|35000|1
+DH13|Đã hoàn thành|1760313600|4
+Pizza xúc xích|110000|1
+Pizza gà BBQ|125000|1
+Gà rán cay|37000|1
+Coca-Cola|10000|2
+DH14|Đã hoàn thành|1760400000|3
+Gà nướng mật ong|40000|1
+Gà sốt tiêu đen|42000|1
+Trà chanh|15000|1
+DH15|Đã hoàn thành|1760486400|1
+Cánh gà chiên nước mắm|38000|2
+DH16|Đã hoàn thành|1760572800|1
+Gà popcorn|30000|2
+DH17|Đã hoàn thành|1760745600|2
+Hotdog|40000|1
+Bánh mì kẹp thịt|30000|1
+DH18|Đã hoàn thành|1760832000|4
+Mì Ý sốt bò bằm|80000|1
+Trà chanh|15000|2
+Pepsi|10000|1
+Gà rán truyền thống|35000|1
+DH19|Đã hoàn thành|1761878400|2
+Pizza xúc xích|110000|1
+Khoai tây chiên|25000|2
+DH20|Đã hoàn thành|1761964800|3
+Pizza gà BBQ|125000|1
+Gà rán cay|37000|1
+Trà chanh|15000|1
+DH21|Đã hoàn thành|1762051200|2
+Pizza thập cẩm|130000|1
+Gà nướng mật ong|40000|1
+DH22|Đã hoàn thành|1763372013|2
+Pizza thập cẩm|130000|1
+Gà nướng mật ong|40000|1
+DH23|Đã hoàn thành|1763372017|3
+Khoai tây chiên|25000|1
+Pizza hải sản|120000|2
+Hamburger|50000|1
+DH24|Đã hoàn thành|1763453562|1
+Hamburger|50000|4
+DH25|Đã hoàn thành|1763468580|1
+Hamburger|50000|2
+DH26|Đã hoàn thành|1763543380|3
+Khoai tây chiên|25000|1
+Pizza hải sản|120000|2
+Hamburger|50000|2
+DH27|Chờ giao đơn|1764473528|2
+Khoai tây chiên|25000|2
+Pizza hải sản|120000|7
